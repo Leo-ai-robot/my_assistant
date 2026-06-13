@@ -4,3 +4,4 @@ venv/
 .DS_Store
 *.pyc
 chat_history*.json
+.DS_Store
